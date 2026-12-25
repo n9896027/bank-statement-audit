@@ -1,0 +1,211 @@
+{
+ "id": 20,
+ "name": "transaction-id-two-column",
+ "file": "pdfs/20_transaction-id-two-column.pdf",
+ "synthetic": true,
+ "tags": [
+  "multi-page",
+  "page-break",
+  "transaction-ids",
+  "credit-debit-columns"
+ ],
+ "pages": 2,
+ "layout": {
+  "number_style": "us",
+  "negative_style": "minus",
+  "date_style": "us",
+  "amount_columns": "credit-debit",
+  "running_balance": true,
+  "transaction_ids": true,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 14,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "",
+  "explicit_plus": false,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "USD",
+   "scale": 2,
+   "running_balance_consistent": true,
+   "opening_balance_minor": 100000,
+   "computed_closing_minor": -1150464,
+   "printed_closing_minor": -1150464,
+   "balanced": true,
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "Card payment MARKET-6072",
+     "id": "TX-260001",
+     "amount_minor": -44943,
+     "printed_balance_minor": 55057
+    },
+    {
+     "date": "2026-01-06",
+     "description": "Transfer SYN-2898",
+     "id": "TX-260002",
+     "amount_minor": -255072,
+     "printed_balance_minor": -200015
+    },
+    {
+     "date": "2026-01-08",
+     "description": "Interest payment",
+     "id": "TX-260003",
+     "amount_minor": 374544,
+     "printed_balance_minor": 174529
+    },
+    {
+     "date": "2026-01-09",
+     "description": "Transfer SYN-1171",
+     "id": "TX-260004",
+     "amount_minor": -78549,
+     "printed_balance_minor": 95980
+    },
+    {
+     "date": "2026-01-12",
+     "description": "Standing order RENT SYN-7882",
+     "id": "TX-260005",
+     "amount_minor": -382424,
+     "printed_balance_minor": -286444
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Refund SHOP-9942",
+     "id": "TX-260006",
+     "amount_minor": 444246,
+     "printed_balance_minor": 157802
+    },
+    {
+     "date": "2026-01-15",
+     "description": "Interest payment",
+     "id": "TX-260007",
+     "amount_minor": 340061,
+     "printed_balance_minor": 497863
+    },
+    {
+     "date": "2026-01-16",
+     "description": "ATM withdrawal SYN-9622",
+     "id": "TX-260008",
+     "amount_minor": -215876,
+     "printed_balance_minor": 281987
+    },
+    {
+     "date": "2026-01-19",
+     "description": "ATM withdrawal SYN-9894",
+     "id": "TX-260009",
+     "amount_minor": -28685,
+     "printed_balance_minor": 253302
+    },
+    {
+     "date": "2026-01-20",
+     "description": "Standing order RENT SYN-6365",
+     "id": "TX-260010",
+     "amount_minor": -352071,
+     "printed_balance_minor": -98769
+    },
+    {
+     "date": "2026-01-22",
+     "description": "Interest payment",
+     "id": "TX-260011",
+     "amount_minor": 123578,
+     "printed_balance_minor": 24809
+    },
+    {
+     "date": "2026-01-25",
+     "description": "Card refund MARKET-4285",
+     "id": "TX-260012",
+     "amount_minor": 19364,
+     "printed_balance_minor": 44173
+    },
+    {
+     "date": "2026-01-27",
+     "description": "ATM withdrawal SYN-7596",
+     "id": "TX-260013",
+     "amount_minor": -243479,
+     "printed_balance_minor": -199306
+    },
+    {
+     "date": "2026-01-30",
+     "description": "Interest payment",
+     "id": "TX-260014",
+     "amount_minor": 187028,
+     "printed_balance_minor": -12278
+    },
+    {
+     "date": "2026-02-02",
+     "description": "Interest payment",
+     "id": "TX-260015",
+     "amount_minor": 422794,
+     "printed_balance_minor": 410516
+    },
+    {
+     "date": "2026-02-03",
+     "description": "Card refund MARKET-2146",
+     "id": "TX-260016",
+     "amount_minor": 2567,
+     "printed_balance_minor": 413083
+    },
+    {
+     "date": "2026-02-05",
+     "description": "Card payment MARKET-9449",
+     "id": "TX-260017",
+     "amount_minor": -108324,
+     "printed_balance_minor": 304759
+    },
+    {
+     "date": "2026-02-08",
+     "description": "Card payment MARKET-3944",
+     "id": "TX-260018",
+     "amount_minor": -126179,
+     "printed_balance_minor": 178580
+    },
+    {
+     "date": "2026-02-11",
+     "description": "Card payment MARKET-4624",
+     "id": "TX-260019",
+     "amount_minor": -91707,
+     "printed_balance_minor": 86873
+    },
+    {
+     "date": "2026-02-14",
+     "description": "ATM withdrawal SYN-5140",
+     "id": "TX-260020",
+     "amount_minor": -187501,
+     "printed_balance_minor": -100628
+    },
+    {
+     "date": "2026-02-16",
+     "description": "Card payment MARKET-4785",
+     "id": "TX-260021",
+     "amount_minor": -360677,
+     "printed_balance_minor": -461305
+    },
+    {
+     "date": "2026-02-19",
+     "description": "Transfer SYN-3898",
+     "id": "TX-260022",
+     "amount_minor": -310119,
+     "printed_balance_minor": -771424
+    },
+    {
+     "date": "2026-02-21",
+     "description": "Card payment MARKET-1824",
+     "id": "TX-260023",
+     "amount_minor": -351683,
+     "printed_balance_minor": -1123107
+    },
+    {
+     "date": "2026-02-23",
+     "description": "Transfer SYN-9605",
+     "id": "TX-260024",
+     "amount_minor": -27357,
+     "printed_balance_minor": -1150464
+    }
+   ]
+  }
+ ]
+}

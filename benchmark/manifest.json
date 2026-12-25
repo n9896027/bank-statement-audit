@@ -1,0 +1,377 @@
+{
+ "count": 30,
+ "statement": "All files are synthetic. No real bank data.",
+ "items": [
+  {
+   "id": 1,
+   "name": "plain-us-single-page",
+   "file": "pdfs/01_plain-us-single-page.pdf",
+   "truth": "truth/01_plain-us-single-page.json",
+   "tags": [
+    "single-page",
+    "signed-amount"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 2,
+   "name": "two-column-credit-debit",
+   "file": "pdfs/02_two-column-credit-debit.pdf",
+   "truth": "truth/02_two-column-credit-debit.json",
+   "tags": [
+    "single-page",
+    "credit-debit-columns"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 3,
+   "name": "parenthesised-negatives",
+   "file": "pdfs/03_parenthesised-negatives.pdf",
+   "truth": "truth/03_parenthesised-negatives.json",
+   "tags": [
+    "single-page",
+    "bracket-negatives"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 4,
+   "name": "german-decimal-comma",
+   "file": "pdfs/04_german-decimal-comma.pdf",
+   "truth": "truth/04_german-decimal-comma.json",
+   "tags": [
+    "single-page",
+    "european-decimal-comma"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 5,
+   "name": "french-thousands-space",
+   "file": "pdfs/05_french-thousands-space.pdf",
+   "truth": "truth/05_french-thousands-space.json",
+   "tags": [
+    "single-page",
+    "european-decimal-comma",
+    "space-thousands"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 6,
+   "name": "swiss-apostrophe-grouping",
+   "file": "pdfs/06_swiss-apostrophe-grouping.pdf",
+   "truth": "truth/06_swiss-apostrophe-grouping.json",
+   "tags": [
+    "single-page",
+    "apostrophe-thousands"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 7,
+   "name": "multi-page-repeated-header",
+   "file": "pdfs/07_multi-page-repeated-header.pdf",
+   "truth": "truth/07_multi-page-repeated-header.json",
+   "tags": [
+    "multi-page",
+    "page-break"
+   ],
+   "pages": 3,
+   "transactions": 44
+  },
+  {
+   "id": 8,
+   "name": "multi-page-no-running-balance",
+   "file": "pdfs/08_multi-page-no-running-balance.pdf",
+   "truth": "truth/08_multi-page-no-running-balance.json",
+   "tags": [
+    "multi-page",
+    "page-break",
+    "no-running-balance"
+   ],
+   "pages": 3,
+   "transactions": 40
+  },
+  {
+   "id": 9,
+   "name": "two-column-page-layout",
+   "file": "pdfs/09_two-column-page-layout.pdf",
+   "truth": "truth/09_two-column-page-layout.json",
+   "tags": [
+    "single-page",
+    "two-column-page"
+   ],
+   "pages": 1,
+   "transactions": 26
+  },
+  {
+   "id": 10,
+   "name": "closing-balance-off-by-one-cent",
+   "file": "pdfs/10_closing-balance-off-by-one-cent.pdf",
+   "truth": "truth/10_closing-balance-off-by-one-cent.json",
+   "tags": [
+    "single-page",
+    "balance-trap",
+    "off-by-one-cent"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 11,
+   "name": "running-balance-break",
+   "file": "pdfs/11_running-balance-break.pdf",
+   "truth": "truth/11_running-balance-break.json",
+   "tags": [
+    "multi-page",
+    "page-break",
+    "balance-trap"
+   ],
+   "pages": 3,
+   "transactions": 30
+  },
+  {
+   "id": 12,
+   "name": "unsorted-chronology",
+   "file": "pdfs/12_unsorted-chronology.pdf",
+   "truth": "truth/12_unsorted-chronology.json",
+   "tags": [
+    "single-page",
+    "balance-trap",
+    "unsorted"
+   ],
+   "pages": 2,
+   "transactions": 22
+  },
+  {
+   "id": 13,
+   "name": "row-split-across-page-break",
+   "file": "pdfs/13_row-split-across-page-break.pdf",
+   "truth": "truth/13_row-split-across-page-break.json",
+   "tags": [
+    "multi-page",
+    "page-break",
+    "row-split"
+   ],
+   "pages": 3,
+   "transactions": 20
+  },
+  {
+   "id": 14,
+   "name": "explicit-plus-sign-credits",
+   "file": "pdfs/14_explicit-plus-sign-credits.pdf",
+   "truth": "truth/14_explicit-plus-sign-credits.json",
+   "tags": [
+    "single-page",
+    "plus-sign"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 15,
+   "name": "uk-format-gbp",
+   "file": "pdfs/15_uk-format-gbp.pdf",
+   "truth": "truth/15_uk-format-gbp.json",
+   "tags": [
+    "single-page"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 16,
+   "name": "iso-dates-eur",
+   "file": "pdfs/16_iso-dates-eur.pdf",
+   "truth": "truth/16_iso-dates-eur.json",
+   "tags": [
+    "single-page",
+    "european-decimal-comma"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 17,
+   "name": "jpy-zero-decimal",
+   "file": "pdfs/17_jpy-zero-decimal.pdf",
+   "truth": "truth/17_jpy-zero-decimal.json",
+   "tags": [
+    "single-page",
+    "zero-decimal"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 18,
+   "name": "kwd-three-decimal",
+   "file": "pdfs/18_kwd-three-decimal.pdf",
+   "truth": "truth/18_kwd-three-decimal.json",
+   "tags": [
+    "single-page",
+    "three-decimal"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 19,
+   "name": "transaction-id-column",
+   "file": "pdfs/19_transaction-id-column.pdf",
+   "truth": "truth/19_transaction-id-column.json",
+   "tags": [
+    "single-page",
+    "transaction-ids"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 20,
+   "name": "transaction-id-two-column",
+   "file": "pdfs/20_transaction-id-two-column.pdf",
+   "truth": "truth/20_transaction-id-two-column.json",
+   "tags": [
+    "multi-page",
+    "page-break",
+    "transaction-ids",
+    "credit-debit-columns"
+   ],
+   "pages": 2,
+   "transactions": 24
+  },
+  {
+   "id": 21,
+   "name": "totals-and-count-page",
+   "file": "pdfs/21_totals-and-count-page.pdf",
+   "truth": "truth/21_totals-and-count-page.json",
+   "tags": [
+    "single-page",
+    "totals-block"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 22,
+   "name": "no-grouping-plain-amounts",
+   "file": "pdfs/22_no-grouping-plain-amounts.pdf",
+   "truth": "truth/22_no-grouping-plain-amounts.json",
+   "tags": [
+    "single-page"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 23,
+   "name": "currency-symbol-prefix",
+   "file": "pdfs/23_currency-symbol-prefix.pdf",
+   "truth": "truth/23_currency-symbol-prefix.json",
+   "tags": [
+    "single-page",
+    "currency-symbol"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 24,
+   "name": "dense-60-rows",
+   "file": "pdfs/24_dense-60-rows.pdf",
+   "truth": "truth/24_dense-60-rows.json",
+   "tags": [
+    "multi-page",
+    "page-break"
+   ],
+   "pages": 3,
+   "transactions": 60
+  },
+  {
+   "id": 25,
+   "name": "small-cent-amounts",
+   "file": "pdfs/25_small-cent-amounts.pdf",
+   "truth": "truth/25_small-cent-amounts.json",
+   "tags": [
+    "single-page",
+    "balance-trap",
+    "sub-unit-amounts"
+   ],
+   "pages": 2,
+   "transactions": 30
+  },
+  {
+   "id": 26,
+   "name": "tilted-1.5-degree",
+   "file": "pdfs/26_tilted-1.5-degree.pdf",
+   "truth": "truth/26_tilted-1.5-degree.json",
+   "tags": [
+    "single-page",
+    "tilted"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 27,
+   "name": "zero-amount-row",
+   "file": "pdfs/27_zero-amount-row.pdf",
+   "truth": "truth/27_zero-amount-row.json",
+   "tags": [
+    "single-page",
+    "zero-amount-row"
+   ],
+   "pages": 1,
+   "transactions": 14
+  },
+  {
+   "id": 28,
+   "name": "multi-currency-two-sections",
+   "file": "pdfs/28_multi-currency-two-sections.pdf",
+   "truth": "truth/28_multi-currency-two-sections.json",
+   "tags": [
+    "multi-currency",
+    "multi-page",
+    "page-break"
+   ],
+   "pages": 2,
+   "transactions": 24
+  },
+  {
+   "id": 29,
+   "name": "multi-currency-three-sections",
+   "file": "pdfs/29_multi-currency-three-sections.pdf",
+   "truth": "truth/29_multi-currency-three-sections.json",
+   "tags": [
+    "multi-currency",
+    "multi-page",
+    "page-break"
+   ],
+   "pages": 3,
+   "transactions": 30
+  },
+  {
+   "id": 30,
+   "name": "refund-as-negative-credit",
+   "file": "pdfs/30_refund-as-negative-credit.pdf",
+   "truth": "truth/30_refund-as-negative-credit.json",
+   "tags": [
+    "multi-page",
+    "page-break",
+    "negative-in-credit-column",
+    "balance-trap"
+   ],
+   "pages": 2,
+   "transactions": 24
+  }
+ ]
+}

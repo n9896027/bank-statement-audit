@@ -1,0 +1,139 @@
+{
+ "id": 17,
+ "name": "jpy-zero-decimal",
+ "file": "pdfs/17_jpy-zero-decimal.pdf",
+ "synthetic": true,
+ "tags": [
+  "single-page",
+  "zero-decimal"
+ ],
+ "pages": 1,
+ "layout": {
+  "number_style": "plain",
+  "negative_style": "minus",
+  "date_style": "us",
+  "amount_columns": "signed-amount",
+  "running_balance": true,
+  "transaction_ids": false,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 18,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "",
+  "explicit_plus": false,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "JPY",
+   "scale": 0,
+   "running_balance_consistent": true,
+   "opening_balance_minor": 1000000,
+   "computed_closing_minor": 444620,
+   "printed_closing_minor": 444620,
+   "balanced": true,
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "ATM withdrawal SYN-7771",
+     "id": null,
+     "amount_minor": -59311,
+     "printed_balance_minor": 940689
+    },
+    {
+     "date": "2026-01-07",
+     "description": "Direct debit UTIL-7129",
+     "id": null,
+     "amount_minor": -434041,
+     "printed_balance_minor": 506648
+    },
+    {
+     "date": "2026-01-09",
+     "description": "Refund SHOP-5941",
+     "id": null,
+     "amount_minor": 247718,
+     "printed_balance_minor": 754366
+    },
+    {
+     "date": "2026-01-12",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 177303,
+     "printed_balance_minor": 931669
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Standing order RENT SYN-4474",
+     "id": null,
+     "amount_minor": -333252,
+     "printed_balance_minor": 598417
+    },
+    {
+     "date": "2026-01-16",
+     "description": "Refund SHOP-5526",
+     "id": null,
+     "amount_minor": 77021,
+     "printed_balance_minor": 675438
+    },
+    {
+     "date": "2026-01-19",
+     "description": "Direct debit UTIL-6661",
+     "id": null,
+     "amount_minor": -58465,
+     "printed_balance_minor": 616973
+    },
+    {
+     "date": "2026-01-21",
+     "description": "Direct debit UTIL-9698",
+     "id": null,
+     "amount_minor": -259195,
+     "printed_balance_minor": 357778
+    },
+    {
+     "date": "2026-01-22",
+     "description": "Standing order RENT SYN-2453",
+     "id": null,
+     "amount_minor": -278365,
+     "printed_balance_minor": 79413
+    },
+    {
+     "date": "2026-01-24",
+     "description": "Refund SHOP-5311",
+     "id": null,
+     "amount_minor": 271465,
+     "printed_balance_minor": 350878
+    },
+    {
+     "date": "2026-01-25",
+     "description": "Direct debit UTIL-8968",
+     "id": null,
+     "amount_minor": -32538,
+     "printed_balance_minor": 318340
+    },
+    {
+     "date": "2026-01-27",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 268872,
+     "printed_balance_minor": 587212
+    },
+    {
+     "date": "2026-01-29",
+     "description": "Refund SHOP-6572",
+     "id": null,
+     "amount_minor": 299950,
+     "printed_balance_minor": 887162
+    },
+    {
+     "date": "2026-01-30",
+     "description": "Direct debit UTIL-2130",
+     "id": null,
+     "amount_minor": -442542,
+     "printed_balance_minor": 444620
+    }
+   ]
+  }
+ ]
+}

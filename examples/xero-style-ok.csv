@@ -1,0 +1,4 @@
+Date,Payee,Reference,Amount,Balance
+15/01/2026,Opening Balance,,,1000.00
+16/01/2026,Acme Consulting,INV-1042,250.00,1250.00
+20/01/2026,Office rent,DD-001,-900.00,350.00

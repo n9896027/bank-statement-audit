@@ -1,0 +1,139 @@
+{
+ "id": 18,
+ "name": "kwd-three-decimal",
+ "file": "pdfs/18_kwd-three-decimal.pdf",
+ "synthetic": true,
+ "tags": [
+  "single-page",
+  "three-decimal"
+ ],
+ "pages": 1,
+ "layout": {
+  "number_style": "de",
+  "negative_style": "minus",
+  "date_style": "us",
+  "amount_columns": "signed-amount",
+  "running_balance": true,
+  "transaction_ids": false,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 18,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "",
+  "explicit_plus": false,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "KWD",
+   "scale": 3,
+   "running_balance_consistent": true,
+   "opening_balance_minor": 1000000,
+   "computed_closing_minor": -485732,
+   "printed_closing_minor": -485732,
+   "balanced": true,
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "Standing order RENT SYN-5440",
+     "id": null,
+     "amount_minor": -382404,
+     "printed_balance_minor": 617596
+    },
+    {
+     "date": "2026-01-07",
+     "description": "Transfer SYN-6954",
+     "id": null,
+     "amount_minor": -252267,
+     "printed_balance_minor": 365329
+    },
+    {
+     "date": "2026-01-10",
+     "description": "Interest payment",
+     "id": null,
+     "amount_minor": 262111,
+     "printed_balance_minor": 627440
+    },
+    {
+     "date": "2026-01-11",
+     "description": "Standing order RENT SYN-5541",
+     "id": null,
+     "amount_minor": -242852,
+     "printed_balance_minor": 384588
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Transfer SYN-2610",
+     "id": null,
+     "amount_minor": -227525,
+     "printed_balance_minor": 157063
+    },
+    {
+     "date": "2026-01-14",
+     "description": "Direct debit UTIL-9998",
+     "id": null,
+     "amount_minor": -321547,
+     "printed_balance_minor": -164484
+    },
+    {
+     "date": "2026-01-15",
+     "description": "Card payment MARKET-7300",
+     "id": null,
+     "amount_minor": -358095,
+     "printed_balance_minor": -522579
+    },
+    {
+     "date": "2026-01-17",
+     "description": "Standing order RENT SYN-4786",
+     "id": null,
+     "amount_minor": -297597,
+     "printed_balance_minor": -820176
+    },
+    {
+     "date": "2026-01-18",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 365775,
+     "printed_balance_minor": -454401
+    },
+    {
+     "date": "2026-01-19",
+     "description": "ATM withdrawal SYN-8966",
+     "id": null,
+     "amount_minor": -356644,
+     "printed_balance_minor": -811045
+    },
+    {
+     "date": "2026-01-21",
+     "description": "Card refund MARKET-7521",
+     "id": null,
+     "amount_minor": 290999,
+     "printed_balance_minor": -520046
+    },
+    {
+     "date": "2026-01-24",
+     "description": "ATM withdrawal SYN-6130",
+     "id": null,
+     "amount_minor": -382617,
+     "printed_balance_minor": -902663
+    },
+    {
+     "date": "2026-01-27",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 113825,
+     "printed_balance_minor": -788838
+    },
+    {
+     "date": "2026-01-30",
+     "description": "Card refund MARKET-7671",
+     "id": null,
+     "amount_minor": 303106,
+     "printed_balance_minor": -485732
+    }
+   ]
+  }
+ ]
+}

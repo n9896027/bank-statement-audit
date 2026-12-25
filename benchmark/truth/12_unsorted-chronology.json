@@ -1,0 +1,196 @@
+{
+ "id": 12,
+ "name": "unsorted-chronology",
+ "file": "pdfs/12_unsorted-chronology.pdf",
+ "synthetic": true,
+ "tags": [
+  "single-page",
+  "balance-trap",
+  "unsorted"
+ ],
+ "pages": 2,
+ "layout": {
+  "number_style": "us",
+  "negative_style": "minus",
+  "date_style": "us",
+  "amount_columns": "signed-amount",
+  "running_balance": true,
+  "transaction_ids": false,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 18,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "",
+  "explicit_plus": false,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "USD",
+   "scale": 2,
+   "running_balance_consistent": false,
+   "opening_balance_minor": 100000,
+   "computed_closing_minor": -1519035,
+   "printed_closing_minor": 318570,
+   "balanced": false,
+   "transactions": [
+    {
+     "date": "2026-01-09",
+     "description": "Transfer SYN-7004",
+     "id": null,
+     "amount_minor": -86702,
+     "printed_balance_minor": 401201
+    },
+    {
+     "date": "2026-02-19",
+     "description": "Card payment MARKET-1520",
+     "id": null,
+     "amount_minor": -446107,
+     "printed_balance_minor": -1519035
+    },
+    {
+     "date": "2026-01-05",
+     "description": "Card payment MARKET-8838",
+     "id": null,
+     "amount_minor": -44787,
+     "printed_balance_minor": 55213
+    },
+    {
+     "date": "2026-02-16",
+     "description": "ATM withdrawal SYN-4838",
+     "id": null,
+     "amount_minor": -325242,
+     "printed_balance_minor": -1072928
+    },
+    {
+     "date": "2026-01-10",
+     "description": "Card payment MARKET-2147",
+     "id": null,
+     "amount_minor": -45534,
+     "printed_balance_minor": 355667
+    },
+    {
+     "date": "2026-01-18",
+     "description": "Interest payment",
+     "id": null,
+     "amount_minor": 323080,
+     "printed_balance_minor": 703956
+    },
+    {
+     "date": "2026-01-26",
+     "description": "ATM withdrawal SYN-6022",
+     "id": null,
+     "amount_minor": -189032,
+     "printed_balance_minor": -31407
+    },
+    {
+     "date": "2026-02-03",
+     "description": "Card refund MARKET-2607",
+     "id": null,
+     "amount_minor": 227639,
+     "printed_balance_minor": 104700
+    },
+    {
+     "date": "2026-02-09",
+     "description": "ATM withdrawal SYN-1612",
+     "id": null,
+     "amount_minor": -430601,
+     "printed_balance_minor": -391161
+    },
+    {
+     "date": "2026-02-14",
+     "description": "ATM withdrawal SYN-7798",
+     "id": null,
+     "amount_minor": -193513,
+     "printed_balance_minor": -747686
+    },
+    {
+     "date": "2026-01-06",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 442911,
+     "printed_balance_minor": 498124
+    },
+    {
+     "date": "2026-01-14",
+     "description": "Refund SHOP-7172",
+     "id": null,
+     "amount_minor": 244903,
+     "printed_balance_minor": 563473
+    },
+    {
+     "date": "2026-01-21",
+     "description": "Transfer SYN-5122",
+     "id": null,
+     "amount_minor": -203069,
+     "printed_balance_minor": 500887
+    },
+    {
+     "date": "2026-02-08",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 353960,
+     "printed_balance_minor": 39440
+    },
+    {
+     "date": "2026-01-23",
+     "description": "Direct debit UTIL-8998",
+     "id": null,
+     "amount_minor": -343262,
+     "printed_balance_minor": 157625
+    },
+    {
+     "date": "2026-01-17",
+     "description": "Direct debit UTIL-8317",
+     "id": null,
+     "amount_minor": -182597,
+     "printed_balance_minor": 380876
+    },
+    {
+     "date": "2026-02-06",
+     "description": "ATM withdrawal SYN-9403",
+     "id": null,
+     "amount_minor": -419220,
+     "printed_balance_minor": -314520
+    },
+    {
+     "date": "2026-02-01",
+     "description": "Card payment MARKET-2842",
+     "id": null,
+     "amount_minor": -11898,
+     "printed_balance_minor": -122939
+    },
+    {
+     "date": "2026-01-08",
+     "description": "Transfer SYN-6452",
+     "id": null,
+     "amount_minor": -10221,
+     "printed_balance_minor": 487903
+    },
+    {
+     "date": "2026-02-11",
+     "description": "Direct debit UTIL-4596",
+     "id": null,
+     "amount_minor": -163012,
+     "printed_balance_minor": -554173
+    },
+    {
+     "date": "2026-01-29",
+     "description": "Standing order RENT SYN-2803",
+     "id": null,
+     "amount_minor": -79634,
+     "printed_balance_minor": -111041
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Direct debit UTIL-1166",
+     "id": null,
+     "amount_minor": -37097,
+     "printed_balance_minor": 318570
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+Transaction Date,Description,Transaction ID,Amount,Balance
+01/15/2026,Opening vendor,REF-1001,1200.00,2200.00
+01/16/2026,Coffee shop,REF-1002,-45.50,2154.49
+01/20/2026,Wire out,REF-1003,-1000.00,1154.49

@@ -1,0 +1,4 @@
+Transaction Date,Description,Currency,Amount,Balance
+01/13/2026,Sale,USD,1,234.56,2,234.56
+16/01/2026,Postage,USD,-12,50,2,222.06
+01/21/2026,Server,USD,-99.99,2,122.07

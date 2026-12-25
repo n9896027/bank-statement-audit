@@ -1,0 +1,139 @@
+{
+ "id": 23,
+ "name": "currency-symbol-prefix",
+ "file": "pdfs/23_currency-symbol-prefix.pdf",
+ "synthetic": true,
+ "tags": [
+  "single-page",
+  "currency-symbol"
+ ],
+ "pages": 1,
+ "layout": {
+  "number_style": "de",
+  "negative_style": "minus",
+  "date_style": "eu",
+  "amount_columns": "signed-amount",
+  "running_balance": true,
+  "transaction_ids": false,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 18,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "\u20ac",
+  "explicit_plus": false,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "EUR",
+   "scale": 2,
+   "running_balance_consistent": true,
+   "opening_balance_minor": 100000,
+   "computed_closing_minor": -521299,
+   "printed_closing_minor": -521299,
+   "balanced": true,
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 30575,
+     "printed_balance_minor": 130575
+    },
+    {
+     "date": "2026-01-07",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 22532,
+     "printed_balance_minor": 153107
+    },
+    {
+     "date": "2026-01-08",
+     "description": "Interest payment",
+     "id": null,
+     "amount_minor": 141817,
+     "printed_balance_minor": 294924
+    },
+    {
+     "date": "2026-01-11",
+     "description": "Card payment MARKET-4474",
+     "id": null,
+     "amount_minor": -248499,
+     "printed_balance_minor": 46425
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Transfer SYN-3093",
+     "id": null,
+     "amount_minor": -356413,
+     "printed_balance_minor": -309988
+    },
+    {
+     "date": "2026-01-16",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 46440,
+     "printed_balance_minor": -263548
+    },
+    {
+     "date": "2026-01-18",
+     "description": "Direct debit UTIL-2592",
+     "id": null,
+     "amount_minor": -110486,
+     "printed_balance_minor": -374034
+    },
+    {
+     "date": "2026-01-19",
+     "description": "Transfer SYN-1132",
+     "id": null,
+     "amount_minor": -159807,
+     "printed_balance_minor": -533841
+    },
+    {
+     "date": "2026-01-22",
+     "description": "Card payment MARKET-9006",
+     "id": null,
+     "amount_minor": -188293,
+     "printed_balance_minor": -722134
+    },
+    {
+     "date": "2026-01-23",
+     "description": "Interest payment",
+     "id": null,
+     "amount_minor": 300171,
+     "printed_balance_minor": -421963
+    },
+    {
+     "date": "2026-01-26",
+     "description": "ATM withdrawal SYN-3178",
+     "id": null,
+     "amount_minor": -63362,
+     "printed_balance_minor": -485325
+    },
+    {
+     "date": "2026-01-28",
+     "description": "Transfer SYN-1813",
+     "id": null,
+     "amount_minor": -141831,
+     "printed_balance_minor": -627156
+    },
+    {
+     "date": "2026-01-31",
+     "description": "Interest payment",
+     "id": null,
+     "amount_minor": 439998,
+     "printed_balance_minor": -187158
+    },
+    {
+     "date": "2026-02-02",
+     "description": "Direct debit UTIL-5483",
+     "id": null,
+     "amount_minor": -334141,
+     "printed_balance_minor": -521299
+    }
+   ]
+  }
+ ]
+}

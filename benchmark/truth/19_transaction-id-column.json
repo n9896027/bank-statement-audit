@@ -1,0 +1,139 @@
+{
+ "id": 19,
+ "name": "transaction-id-column",
+ "file": "pdfs/19_transaction-id-column.pdf",
+ "synthetic": true,
+ "tags": [
+  "single-page",
+  "transaction-ids"
+ ],
+ "pages": 1,
+ "layout": {
+  "number_style": "us",
+  "negative_style": "minus",
+  "date_style": "us",
+  "amount_columns": "signed-amount",
+  "running_balance": true,
+  "transaction_ids": true,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 18,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "",
+  "explicit_plus": false,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "USD",
+   "scale": 2,
+   "running_balance_consistent": true,
+   "opening_balance_minor": 100000,
+   "computed_closing_minor": 1169756,
+   "printed_closing_minor": 1169756,
+   "balanced": true,
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "Card refund MARKET-5756",
+     "id": "TX-260001",
+     "amount_minor": 171850,
+     "printed_balance_minor": 271850
+    },
+    {
+     "date": "2026-01-07",
+     "description": "Transfer SYN-9426",
+     "id": "TX-260002",
+     "amount_minor": -436846,
+     "printed_balance_minor": -164996
+    },
+    {
+     "date": "2026-01-08",
+     "description": "Interest payment",
+     "id": "TX-260003",
+     "amount_minor": 360151,
+     "printed_balance_minor": 195155
+    },
+    {
+     "date": "2026-01-09",
+     "description": "Card payment MARKET-3356",
+     "id": "TX-260004",
+     "amount_minor": -118877,
+     "printed_balance_minor": 76278
+    },
+    {
+     "date": "2026-01-11",
+     "description": "Interest payment",
+     "id": "TX-260005",
+     "amount_minor": 38151,
+     "printed_balance_minor": 114429
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Interest payment",
+     "id": "TX-260006",
+     "amount_minor": 280860,
+     "printed_balance_minor": 395289
+    },
+    {
+     "date": "2026-01-16",
+     "description": "Salary SYNTH PAYROLL",
+     "id": "TX-260007",
+     "amount_minor": 85620,
+     "printed_balance_minor": 480909
+    },
+    {
+     "date": "2026-01-18",
+     "description": "Card payment MARKET-1473",
+     "id": "TX-260008",
+     "amount_minor": -163758,
+     "printed_balance_minor": 317151
+    },
+    {
+     "date": "2026-01-19",
+     "description": "Card payment MARKET-3378",
+     "id": "TX-260009",
+     "amount_minor": -6814,
+     "printed_balance_minor": 310337
+    },
+    {
+     "date": "2026-01-20",
+     "description": "Interest payment",
+     "id": "TX-260010",
+     "amount_minor": 83884,
+     "printed_balance_minor": 394221
+    },
+    {
+     "date": "2026-01-21",
+     "description": "Refund SHOP-4600",
+     "id": "TX-260011",
+     "amount_minor": 324215,
+     "printed_balance_minor": 718436
+    },
+    {
+     "date": "2026-01-23",
+     "description": "Card refund MARKET-3583",
+     "id": "TX-260012",
+     "amount_minor": 218969,
+     "printed_balance_minor": 937405
+    },
+    {
+     "date": "2026-01-26",
+     "description": "Standing order RENT SYN-6741",
+     "id": "TX-260013",
+     "amount_minor": -175914,
+     "printed_balance_minor": 761491
+    },
+    {
+     "date": "2026-01-28",
+     "description": "Interest payment",
+     "id": "TX-260014",
+     "amount_minor": 408265,
+     "printed_balance_minor": 1169756
+    }
+   ]
+  }
+ ]
+}

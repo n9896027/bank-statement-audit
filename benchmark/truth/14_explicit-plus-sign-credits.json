@@ -1,0 +1,139 @@
+{
+ "id": 14,
+ "name": "explicit-plus-sign-credits",
+ "file": "pdfs/14_explicit-plus-sign-credits.pdf",
+ "synthetic": true,
+ "tags": [
+  "single-page",
+  "plus-sign"
+ ],
+ "pages": 1,
+ "layout": {
+  "number_style": "us",
+  "negative_style": "minus",
+  "date_style": "us",
+  "amount_columns": "signed-amount",
+  "running_balance": true,
+  "transaction_ids": false,
+  "two_column_page": false,
+  "tilt_degrees": 0.0,
+  "rows_per_page": 18,
+  "repeat_header": true,
+  "brought_forward_labels": false,
+  "totals_block": false,
+  "currency_symbol": "",
+  "explicit_plus": true,
+  "row_split_across_pages": false
+ },
+ "ledgers": [
+  {
+   "currency": "USD",
+   "scale": 2,
+   "running_balance_consistent": true,
+   "opening_balance_minor": 100000,
+   "computed_closing_minor": 42688,
+   "printed_closing_minor": 42688,
+   "balanced": true,
+   "transactions": [
+    {
+     "date": "2026-01-05",
+     "description": "Direct debit UTIL-6823",
+     "id": null,
+     "amount_minor": -157326,
+     "printed_balance_minor": -57326
+    },
+    {
+     "date": "2026-01-08",
+     "description": "Direct debit UTIL-2360",
+     "id": null,
+     "amount_minor": -79363,
+     "printed_balance_minor": -136689
+    },
+    {
+     "date": "2026-01-10",
+     "description": "ATM withdrawal SYN-3043",
+     "id": null,
+     "amount_minor": -37245,
+     "printed_balance_minor": -173934
+    },
+    {
+     "date": "2026-01-13",
+     "description": "Refund SHOP-7592",
+     "id": null,
+     "amount_minor": 315144,
+     "printed_balance_minor": 141210
+    },
+    {
+     "date": "2026-01-14",
+     "description": "Direct debit UTIL-5673",
+     "id": null,
+     "amount_minor": -353686,
+     "printed_balance_minor": -212476
+    },
+    {
+     "date": "2026-01-16",
+     "description": "Direct debit UTIL-6962",
+     "id": null,
+     "amount_minor": -433289,
+     "printed_balance_minor": -645765
+    },
+    {
+     "date": "2026-01-17",
+     "description": "Card refund MARKET-8914",
+     "id": null,
+     "amount_minor": 118932,
+     "printed_balance_minor": -526833
+    },
+    {
+     "date": "2026-01-19",
+     "description": "Refund SHOP-1240",
+     "id": null,
+     "amount_minor": 54730,
+     "printed_balance_minor": -472103
+    },
+    {
+     "date": "2026-01-21",
+     "description": "Card refund MARKET-1346",
+     "id": null,
+     "amount_minor": 200790,
+     "printed_balance_minor": -271313
+    },
+    {
+     "date": "2026-01-22",
+     "description": "Interest payment",
+     "id": null,
+     "amount_minor": 118671,
+     "printed_balance_minor": -152642
+    },
+    {
+     "date": "2026-01-25",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 161068,
+     "printed_balance_minor": 8426
+    },
+    {
+     "date": "2026-01-28",
+     "description": "Card payment MARKET-9058",
+     "id": null,
+     "amount_minor": -375678,
+     "printed_balance_minor": -367252
+    },
+    {
+     "date": "2026-01-29",
+     "description": "Salary SYNTH PAYROLL",
+     "id": null,
+     "amount_minor": 241031,
+     "printed_balance_minor": -126221
+    },
+    {
+     "date": "2026-01-30",
+     "description": "Card refund MARKET-5960",
+     "id": null,
+     "amount_minor": 168909,
+     "printed_balance_minor": 42688
+    }
+   ]
+  }
+ ]
+}
