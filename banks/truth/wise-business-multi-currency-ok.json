@@ -1,0 +1,31 @@
+{
+ "bank": "Wise Business Multi-Currency",
+ "sample": "banks/samples/wise-business-multi-currency-ok.csv",
+ "synthetic": true,
+ "note": "Two-currency statement (EUR + USD) split into one ledger per currency by the Currency column; both ledgers reconcile exactly. The clean half of the Wise pair.",
+ "expected": {
+  "exit_code": 0,
+  "ledgers": [
+   {
+    "currency": "EUR",
+    "opening_minor": 500000,
+    "closing_minor": 430000,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "MISSING_FITID"
+    ],
+    "ok": true
+   },
+   {
+    "currency": "USD",
+    "opening_minor": 100000,
+    "closing_minor": 175500,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "MISSING_FITID"
+    ],
+    "ok": true
+   }
+  ]
+ }
+}

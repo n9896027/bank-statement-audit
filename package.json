@@ -1,0 +1,43 @@
+{
+  "name": "bank-statement-audit",
+  "version": "0.1.0",
+  "description": "Offline, zero-network CLI that audits exported bank statement files (QBO, QFX, OFX, IIF, CSV) for exact-cent reconciliation errors and duplicate FITIDs. npx wrapper around the repository's Python 3 stdlib-only CLI.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "bank-statement-audit": "bin/bsaudit.mjs"
+  },
+  "files": [
+    "bin/",
+    "bsaudit/",
+    "bsaudit.py",
+    "banks/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bank-statement",
+    "reconciliation",
+    "qbo",
+    "ofx",
+    "qfx",
+    "iif",
+    "csv",
+    "quickbooks",
+    "xero",
+    "audit",
+    "offline",
+    "fitid"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n9896027/bank-statement-audit.git"
+  }
+}

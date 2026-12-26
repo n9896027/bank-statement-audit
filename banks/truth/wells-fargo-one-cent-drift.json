@@ -1,0 +1,23 @@
+{
+ "bank": "Wells Fargo Business Choice",
+ "sample": "banks/samples/wells-fargo-one-cent-drift.csv",
+ "synthetic": true,
+ "note": "The closing balance is 0.01 short of the equation (13949.99 vs 13950.00): the one-cent drift a client close notices. The trap half of the Wells Fargo pair.",
+ "expected": {
+  "exit_code": 1,
+  "ledgers": [
+   {
+    "currency": null,
+    "opening_minor": 1250000,
+    "closing_minor": 1394999,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "BALANCE_OFF_BY_ONE_CENT",
+     "MISSING_FITID",
+     "RUNNING_BALANCE_OFF_BY_ONE_CENT"
+    ],
+    "ok": false
+   }
+  ]
+ }
+}

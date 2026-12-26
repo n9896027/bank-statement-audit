@@ -1,0 +1,20 @@
+{
+ "bank": "Capital One Spark Business",
+ "sample": "banks/samples/capital-one-spark-duplicate-fitid.qbo",
+ "synthetic": true,
+ "note": "FITID SPK-4501 on two rows: a double import that would double-post in QuickBooks Online / Xero. The trap half of the Capital One pair.",
+ "expected": {
+  "exit_code": 1,
+  "ledgers": [
+   {
+    "currency": "USD",
+    "opening_minor": null,
+    "closing_minor": -71500,
+    "codes": [
+     "DUPLICATE_FITID"
+    ],
+    "ok": false
+   }
+  ]
+ }
+}

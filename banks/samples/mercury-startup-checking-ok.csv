@@ -1,0 +1,5 @@
+Transaction Date,Payee,Transaction ID,Amount,Balance
+02/01/2026,Opening Balance,,,8000.00
+02/03/2026,ACH refund from client,ACH-901,450.00,8450.00
+02/05/2026,Software subscription,SUB-77,-120.00,8330.00
+02/08/2026,ACH refund reversal,ACH-902,-450.00,7880.00

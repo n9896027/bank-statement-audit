@@ -1,0 +1,5 @@
+Transaction Date,Payee,Transaction ID,Amount,Balance,Currency
+12/01/2026,Opening Balance,,,5000.00,EUR
+12/02/2026,Client invoice settled,WISE-1001,2500.00,7500.00,EUR
+12/02/2026,FX fee split out,WISE-1002,-12.50,7500.00,EUR
+12/03/2026,Payroll run,WISE-1003,-3200.00,4300.00,EUR

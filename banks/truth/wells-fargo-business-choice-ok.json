@@ -1,0 +1,21 @@
+{
+ "bank": "Wells Fargo Business Choice",
+ "sample": "banks/samples/wells-fargo-business-choice-ok.csv",
+ "synthetic": true,
+ "note": "Clean statement, every running balance continuous. The clean half of the Wells Fargo pair.",
+ "expected": {
+  "exit_code": 0,
+  "ledgers": [
+   {
+    "currency": null,
+    "opening_minor": 1250000,
+    "closing_minor": 1395000,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "MISSING_FITID"
+    ],
+    "ok": true
+   }
+  ]
+ }
+}

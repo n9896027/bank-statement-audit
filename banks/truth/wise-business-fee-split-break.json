@@ -1,0 +1,23 @@
+{
+ "bank": "Wise Business Multi-Currency",
+ "sample": "banks/samples/wise-business-fee-split-break.csv",
+ "synthetic": true,
+ "note": "Fee split out as its own row (WISE-1002, -12.50) but the Balance column never moves for it: the running balance breaks on that row and the closing balance is off by the fee. The trap half of the Wise pair.",
+ "expected": {
+  "exit_code": 1,
+  "ledgers": [
+   {
+    "currency": "EUR",
+    "opening_minor": 500000,
+    "closing_minor": 430000,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "BALANCE_MISMATCH",
+     "MISSING_FITID",
+     "RUNNING_BALANCE_BREAK"
+    ],
+    "ok": false
+   }
+  ]
+ }
+}

@@ -210,7 +210,15 @@ def _load_ofx_xml(text, path, override_scale, override_currency):
 
 def load_ofx(text, path, override_scale=None, override_currency=None):
     if re.search(r"<\?xml", text[:5000], re.I) or "</stmttrn>" in text[:20000].lower():
-        return _load_ofx_xml(text, path, override_scale, override_currency)
+        ledgers = _load_ofx_xml(text, path, override_scale, override_currency)
+        # Hybrid QBO exports close </STMTTRN> but leave sibling tags unclosed, so they are not
+        # well-formed XML and the XML parser fails on them; the SGML loader reads them. Fall
+        # back to it when the XML pass could not parse and the SGML pass finds transactions.
+        if any(i["code"] == "UNREADABLE_FILE" for led in ledgers for i in led.issues):
+            sgml = _load_ofx_sgml(text, path, override_scale, override_currency)
+            if any(led.rows for led in sgml):
+                return sgml
+        return ledgers
     ledgers = _load_ofx_sgml(text, path, override_scale, override_currency)
     if not ledgers:
         led = Ledger("ofx", path)

@@ -1,0 +1,18 @@
+{
+ "bank": "Capital One Spark Business",
+ "sample": "banks/samples/capital-one-spark-refund-ok.qbo",
+ "synthetic": true,
+ "note": "Credit-card refund (SPK-4402, +310.00) against its purchase (SPK-4401, -310.00); LEDGERBAL reconciles with a zero opening. The clean half of the Capital One pair.",
+ "expected": {
+  "exit_code": 0,
+  "ledgers": [
+   {
+    "currency": "USD",
+    "opening_minor": null,
+    "closing_minor": -9500,
+    "codes": [],
+    "ok": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+Date,Payee,Reference,Credit,Debit,Balance
+02/01/2026,Opening Balance,,,,8000.00
+02/03/2026,Client refund,ACH-901,,-450.00,7550.00
+02/05/2026,Software subscription,SUB-77,,-120.00,7430.00

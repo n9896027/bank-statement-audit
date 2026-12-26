@@ -1,0 +1,21 @@
+{
+ "bank": "Mercury Startup Checking",
+ "sample": "banks/samples/mercury-startup-checking-ok.csv",
+ "synthetic": true,
+ "note": "ACH refund posted as a positive credit and its reversal as a negative debit; every running balance follows. The clean half of the Mercury pair.",
+ "expected": {
+  "exit_code": 0,
+  "ledgers": [
+   {
+    "currency": null,
+    "opening_minor": 800000,
+    "closing_minor": 788000,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "MISSING_FITID"
+    ],
+    "ok": true
+   }
+  ]
+ }
+}

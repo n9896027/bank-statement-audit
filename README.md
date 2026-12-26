@@ -29,6 +29,13 @@ No install, no dependencies, Python 3.9+ (tested on 3.9.6, standard library only
 python3 bsaudit.py examples/one-cent-off.csv
 ```
 
+Or through npm, once published (the wrapper runs the same Python CLI and passes its exit code
+through; it needs `python3` on PATH):
+
+```bash
+npx bank-statement-audit examples/one-cent-off.csv --json
+```
+
 ```
 # Bank statement audit
 
@@ -88,6 +95,7 @@ Amounts in JSON are **integer minor units** (cents). Multiply by 10^-scale to di
 | Flag | Purpose |
 | --- | --- |
 | `--format markdown\|json` | report format (default markdown) |
+| `--json` | shorthand for `--format json` |
 | `-o, --out PATH` | write the report to a file instead of stdout |
 | `--currency USD` | force the currency when the file does not state it (sets the minor-unit scale) |
 | `--scale N` | override the minor-unit scale: `0` for JPY, `3` for KWD |
@@ -150,6 +158,14 @@ Regenerate the corpus (byte-identical output, no clock, no random module):
 python3 benchmark/generate.py
 python3 benchmark/bench.py --json benchmark/results/latest.json
 ```
+
+## The four-bank pack (`banks/`)
+
+Eight 100% synthetic statement samples from four high-frequency Western commercial / digital
+banks — Wise Business (multi-currency, fee-split rows), Mercury Startup Checking (ACH refunds and
+sign flips), Capital One Spark Business (card refunds, duplicate FITIDs) and Wells Fargo Business
+Choice (one-cent drift) — each with a truth JSON the test suite holds the CLI to. See
+[`banks/README.md`](banks/README.md).
 
 ## Tests
 

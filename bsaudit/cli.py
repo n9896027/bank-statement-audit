@@ -18,6 +18,7 @@ def build_parser():
                     "Makes no network requests.")
     p.add_argument("files", nargs="+", help="QBO / QFX / OFX / IIF / CSV files to audit")
     p.add_argument("--format", choices=("markdown", "json"), default="markdown", help="report format (default: markdown)")
+    p.add_argument("--json", dest="format_json", action="store_const", const="json", help="shorthand for --format json")
     p.add_argument("-o", "--out", help="write the report to this path instead of stdout")
     p.add_argument("--currency", help="force the statement currency (sets the minor unit scale)")
     p.add_argument("--scale", type=int, help="override minor-unit scale, e.g. 0 for JPY, 3 for KWD")
@@ -28,6 +29,8 @@ def build_parser():
 
 def run(argv=None):
     args = build_parser().parse_args(argv)
+    if args.format_json:
+        args.format = args.format_json
     results = []
     for path in args.files:
         try:

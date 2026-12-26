@@ -1,0 +1,23 @@
+{
+ "bank": "Mercury Startup Checking",
+ "sample": "banks/samples/mercury-startup-sign-flip.csv",
+ "synthetic": true,
+ "note": "The ACH refund sits in the Debit column as -450.00: a negative in a signed column, so the balance equation only reconciles if every sign is swapped (SIGN_FLIP_SUSPECTED). The trap half of the Mercury pair.",
+ "expected": {
+  "exit_code": 1,
+  "ledgers": [
+   {
+    "currency": null,
+    "opening_minor": 800000,
+    "closing_minor": 743000,
+    "codes": [
+     "AMBIGUOUS_DATE_FORMAT",
+     "NEGATIVE_IN_SIGNED_COLUMN",
+     "NEGATIVE_IN_SIGNED_COLUMN",
+     "SIGN_FLIP_SUSPECTED"
+    ],
+    "ok": false
+   }
+  ]
+ }
+}
