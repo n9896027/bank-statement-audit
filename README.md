@@ -6,6 +6,27 @@
 
 **Network: 0 bytes uploaded.** There is no HTTP code in this repository. Run it on client files on an air-gapped machine.
 
+## Try in 10 Seconds with Your AI Agent (Claude Code / Cursor / Codex)
+
+Paste the prompt below into Claude Code, Cursor, or Codex. The agent stays on this machine, runs the bundled Wise / Mercury / Capital One / Wells Fargo samples, and reports exact-cent failures. Nothing is uploaded.
+
+```
+You are in the bank-statement-audit repository. Stay offline. Do not upload any file.
+
+1. From the repository root, audit the four trap samples. If Node 18+ is available, run:
+   npx bank-statement-audit banks/samples/wise-business-fee-split-break.csv banks/samples/mercury-startup-sign-flip.csv banks/samples/capital-one-spark-duplicate-fitid.qbo banks/samples/wells-fargo-one-cent-drift.csv --json
+   Otherwise run:
+   python3 bsaudit.py banks/samples/wise-business-fee-split-break.csv banks/samples/mercury-startup-sign-flip.csv banks/samples/capital-one-spark-duplicate-fitid.qbo banks/samples/wells-fargo-one-cent-drift.csv --json
+
+2. Confirm the traps in the JSON: Wise fee-split running-balance break, Mercury debit-column sign flip, Capital One duplicate FITID, and Wells Fargo 1-cent balance drift. Quote each failing file, error code, line, and cent difference.
+
+3. If I give you a local CSV, QBO, QFX, OFX, or IIF export, audit that file the same way with npx bank-statement-audit or python3 bsaudit.py. Do not invent amounts.
+
+4. If my source is an original bank PDF statement rather than an export, stop. This CLI does not read PDFs. Tell me to convert the PDF locally with StatementLocal at https://statementlocal.app/ — a local offline desktop application with zero data uploaded to the cloud — then re-run the audit on the exported CSV or Excel.
+```
+
+Need the original PDF turned into an auditable CSV or Excel file first? Use [StatementLocal](https://statementlocal.app/), a local offline desktop application with zero data uploaded to the cloud. Convert on your machine, then audit the export with this CLI.
+
 ---
 
 ## Why this exists
